@@ -1,0 +1,162 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Tags & Form Design</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h1, h2 {
+        color: #333;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: auto;
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    a {
+        color: #007BFF;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    ul, ol {
+        margin-left: 20px;
+    }
+
+    form {
+        margin-top: 20px;
+    }
+
+    label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    .gender {
+        display: flex;
+        gap: 10px;
+        margin-top: 5px;
+    }
+
+    .buttons {
+        margin-top: 15px;
+    }
+
+    button {
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+        margin-right: 10px;
+        cursor: pointer;
+    }
+
+    .submit {
+        background: green;
+        color: white;
+    }
+
+    .reset {
+        background: orange;
+        color: white;
+    }
+
+    .cancel {
+        background: red;
+        color: white;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>HTML Tags Deep Dive</h1>
+
+    <!-- Anchor Tag -->
+    <h2>Anchor Tag</h2>
+    <p>
+        Visit 
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a" target="_blank">
+            MDN Anchor Tag Docs
+        </a>
+    </p>
+
+    <!-- Ordered List -->
+    <h2>Ordered List</h2>
+    <ol>
+        <li>&lt;a&gt; – hyperlink</li>
+        <li>&lt;form&gt; – input container</li>
+        <li>&lt;table&gt; – table</li>
+        <li>&lt;div&gt; – layout</li>
+        <li>&lt;img&gt; – image</li>
+    </ol>
+
+    <!-- Unordered List -->
+    <h2>Unordered List</h2>
+    <ul style="list-style-type: square;">
+        <li>&lt;blink&gt;</li>
+        <li>&lt;marquee&gt;</li>
+        <li>&lt;big&gt;</li>
+        <li>&lt;center&gt;</li>
+        <li>&lt;font&gt;</li>
+    </ul>
+
+    <!-- Form -->
+    <h2>User Data Form</h2>
+
+    <form>
+        <label>First Name</label>
+        <input type="text" placeholder="e.g., Nelson" required>
+
+        <label>Last Name</label>
+        <input type="text" placeholder="e.g., Mandela" required>
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <label>Gender</label>
+        <div class="gender">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+        </div>
+
+        <label>Your opinion on "Ubuntu"</label>
+        <textarea rows="4" placeholder="Share your thoughts..."></textarea>
+
+        <div class="buttons">
+            <button type="reset" class="reset">Clear</button>
+            <button type="submit" class="submit">Submit</button>
+            <button type="button" class="cancel" onclick="alert('Cancelled')">Cancel</button>
+        </div>
+    </form>
+
+</div>
+
+</body>
+</html>
